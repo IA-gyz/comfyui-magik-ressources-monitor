@@ -1,0 +1,10 @@
+[project]
+name = "comfyui-magik-ressources-monitor"
+version = "1.0.0"
+description = "Demand-driven CPU, RAM and NVIDIA monitoring for ComfyUI"
+license = {file = "LICENSE"}
+dependencies = ["psutil>=5.9", "nvidia-ml-py"]
+
+[tool.comfy]
+PublisherId = "IA-gyz"
+DisplayName = "Magik Ressources Monitor"
